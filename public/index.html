@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multer File Upload</title>
+</head>
+<body>
+
+    <h2>Single File Upload</h2>
+
+    <form action="/single" method="POST" enctype="multipart/form-data">
+        <input type="file" name="myFile" required>
+        <button type="submit">Upload File</button>
+    </form>
+
+    <hr>
+
+    <h2>Multiple File Upload</h2>
+
+    <form action="/multiple" method="POST" enctype="multipart/form-data">
+        <input type="file" name="myFiles" multiple required>
+        <button type="submit">Upload Files</button>
+    </form>
+
+</body>
+</html>
